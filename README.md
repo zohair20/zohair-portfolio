@@ -1,17 +1,66 @@
-# Portfolio — Zohair Belamaddeb (React + Vite + Tailwind CSS)
+# Zohair | Personal Portfolio
 
-## Lancer en local
+A modern and responsive personal portfolio built to showcase my profile, technical skills, academic journey, and projects.
+
+## About Me
+
+Hi, I'm Zohair, a Computer Science student currently pursuing a Bachelor's degree at EST Kénitra, Morocco.
+
+I hold a Specialized Technician Diploma (DTS) and I'm passionate about software development, modern web technologies, and continuous learning.
+
+## Technologies
+
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
+
+## Features
+
+- Modern and responsive design
+- Light and Dark mode
+- Smooth animations and transitions
+- Skills and technologies showcase
+- Projects presentation
+- Education timeline
+- Contact section
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/USERNAME/zohair-portfolio.git
+```
+
+Install dependencies:
+
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # version de production (dossier dist)
 ```
-Prérequis : Node.js 18+.
 
-## Personnaliser
-Tout le contenu est dans `src/data/site.js` : e-mail, GitHub, LinkedIn, photo, compétences, projets, parcours.
-Le CV téléchargeable est `public/CV_ZOHAIR_BELAMADDEB.pdf` (remplace-le par ta version finale).
-La couleur principale se change dans `src/index.css` (variable `--ac`).
+Run the development server:
 
-## Déployer sur Vercel
-1. Pousse le projet sur GitHub. 2. vercel.com → Add New Project → importe le dépôt. 3. Deploy (Vite détecté automatiquement).
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Deployment
+
+Deployed using Vercel.
+
+## Contact
+
+- GitHub: https://github.com/USERNAME
+
+---
+
+Developed by Zohair.
